@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi, I'm Nir 👋
 
-<!--
-**nirshtam/nirshtam** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+CS student at the University of Florence, graduating in 2027.
+I build full-stack software and am particularly interested in 
+system design, AI applications, and how technology reshapes industries.
 
-Here are some ideas to get you started:
+## Experience
+Over the past year I worked as a contract developer rebuilding 
+the core MVP of a fintech startup — end to end, full stack, 
+in production. Next.js, Flask, MongoDB, Docker.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Stack
+**Frontend:** Next.js, React, TypeScript, JavaScript  
+**Backend:** Python, Flask, Node.js, REST APIs  
+**Database:** MongoDB  
+**Infrastructure:** Docker, Git  
+**CS Fundamentals:** Algorithms, Data Structures, OOP
+
+## Currently
+- 📚 Finishing my CS degree at Università degli Studi di Firenze
+- 🔭 Exploring AI applications and marketplace product design
+- 📫 Reach me at nirshtam@gmail.com
