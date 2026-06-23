@@ -11,7 +11,7 @@ in production. Next.js, Flask, MongoDB, Docker.
 
 ## Stack
 **Frontend:** Next.js, React, TypeScript, JavaScript  
-**Backend:** Python, Flask, Node.js, REST APIs  
+**Backend:** Python, Golang (learning), Flask, Node.js, REST APIs
 **Database:** MongoDB  
 **Infrastructure:** Docker, Git  
 **CS Fundamentals:** Algorithms, Data Structures, OOP
